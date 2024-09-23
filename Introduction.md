@@ -4,6 +4,15 @@ Our course project focuses on analyzing an HIV dataset to uncover significant pa
  Exploratory Data Analysis enables us to work on projects  making the study more clear and interesting . Doing data analysis by collecting the data  , preprocessing  the data , visualizing data  and identifying patterns is much more interesting .  It is important to work on course projects to get the hands-on feel of the project .
 
 
+# Introduction to the Problem:
+ HIV/AIDS remains one of the most significant global health challenges, particularly in regions with limited access to healthcare resources. Despite advances in treatment and prevention, the ability to predict and mitigate the spread of HIV is crucial for improving health outcomes and reducing mortality rates. Accurate identification of individuals at risk and timely intervention can significantly enhance prevention efforts and treatment plans.  
+# Importance and Relevance: 
+Effective HIV prevention and management rely heavily on the ability to predict risk and identify affected individuals early. Leveraging comprehensive datasets that include demographic, behavioral, and healthcare information can provide critical insights into the factors contributing to HIV transmission and progression. This, in turn, facilitates targeted interventions, optimal allocation of resources, and improved patient outcomes.  
+
+# Description : 
+The HIV Prediction Dataset is a comprehensive collection of data designed to facilitate the investigation and forecasting of HIV-related mortality. Numerous attributes are included in this dataset, including the year of data collection ,demographic information, and treatment plan. 
+The main aim is to identify the individuals who are affected by HIV and enabling the HIV prevention and improved health outcomes, and predicting risk of the HIV disease using demographic, behavioral and healthcare data. 
+
 # About SDG 3: 
 SDG 3 aims to ensure healthy lives and promote well-being for all at all ages. This includes reducing maternal mortality, ending preventable deaths of newborns and children, fighting communicable diseases, and ensuring universal access to sexual and reproductive healthcare services.   
 
