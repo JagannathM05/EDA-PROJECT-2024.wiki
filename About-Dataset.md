@@ -1,7 +1,11 @@
-# DATASET DETAILS
-Exploratory Data Analysis Of Understanding HIV/AIDS Trends.    
-There are 31926 instances, i.e. The Collection Of HIV/AIDS Cases From (2011-2021).   
-Source URL: https://catalog.data.gov/dataset/dohmh-hiv-aids-annual-report.
+# Dataset description:  
+This dataset is chosen from the Data.gov Website :
+https://catalog.data.gov/dataset/dohmh-hiv-aids-annual-report   
+There are 31925 rows × 18 columns .  
+
+
+
+
 # KNOWING DATASET
 There are 18 Columns/Feature in The Dataset:
 
